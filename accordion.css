@@ -1,57 +1,57 @@
-body {
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
-    padding: 40px;
+
+.container {
+  width: 80%;
+  max-width: 600px;
+  margin: 50px auto;
 }
 
-.accordion {
-    width: 70%;
-    margin: auto;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    overflow: hidden;
+
+button.accordion {
+  width: 100%;
+  background-color: whitesmoke;
+  border: none;
+  text-align: left;
+  padding: 15px 20px;
+  font-size: 18px;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.2s linear;
 }
 
-.accordion-button {
-    width: 100%;
-    padding: 20px;
-    background: #e3e3e3;
-    border: none;
-    text-align: left;
-    font-size: 20px;
-    cursor: pointer;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+
+button.accordion:focus,
+button.accordion:focus-visible,
+button.accordion:active {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
 }
 
-.accordion-button:hover {
-    background: #d6d6d6;
+
+button.accordion:after {
+  font-family: "fontawesome";
+  content: "\f150";
+  font-size: 18px;
+  float: right;
 }
 
-.accordion-button:focus {
-    outline: none;
-    box-shadow: none;
+button.accordion.is-open:after {
+  content: "\f151";
 }
 
-.accordion-button:focus-visible {
-    outline: 2px solid #777;
-    outline-offset: 3px;
-    border-radius: 4px;
+
+button.accordion:hover,
+button.accordion.is-open {
+  background-color: #ddd;
 }
+
 
 .accordion-content {
-    padding: 20px;
-    display: none;
-    font-size: 18px;
-    background: white;
-    border-top: 1px solid #ccc;
-}
-
-.accordion-content.show {
-    display: block;
-}
-
-.icon {
-    font-size: 20px;
+  background-color: white;
+  border-left: 1px solid whitesmoke;
+  border-right: 1px solid whitesmoke;
+  padding: 0 20px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-in-out;
 }
